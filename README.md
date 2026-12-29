@@ -1,3 +1,6 @@
+**Retired:** As of XLibre X server 25.3, this driver is retired and has been
+superseded by the in-tree `null` input driver.
+
 xf86-input-void - null input driver for XLibre server
 -----------------------------------------------------
 
